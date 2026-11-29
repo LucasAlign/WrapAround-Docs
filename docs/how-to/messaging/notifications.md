@@ -1,16 +1,16 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-11-29
 ---
 
-<!-- @frontend verified 2026-08-27 against Align-FrontEnd: notifications.tsx (the
-in-app "coming soon" empty state), layout.tsx (the Notifications nav item + Bell icon,
-present for staff, volunteer, and family navs at /notifications), and
-notification-settings.tsx (the email preferences that ARE live today, documented in
-../account/manage-notification-emails.md). All three earlier open questions resolved:
-in-app notifications live under a bell-icon "Notifications" nav item; there is no
-read/unread state yet (empty placeholder only); email settings exist and live on the
-profile. -->
+<!-- @frontend verified 2026-08-27, re-checked 2026-11-29 against Align-FrontEnd:
+notifications.tsx (the in-app "coming soon" empty state), layout.tsx (bell placement:
+header bell in the admin/coordinator layouts, sidebar-footer bell for church_advocate
+(#588 removed it from their main nav), a "Notifications" nav item for active families, the
+mobile top-bar bell for every role, and no desktop entry for volunteers/lead volunteers),
+and notification-settings.tsx (the email preferences that ARE live today, documented in
+../account/manage-notification-emails.md). -->
 
 # Notifications
 
@@ -21,7 +21,7 @@ activity without checking constantly.
 
 !!! warning "In-app notifications aren't built yet"
     WrapAround has a **Notifications** area — a bell icon in the navigation — but it's an
-    empty placeholder for now. It reads *"In-app notifications coming soon."* Until it's
+    empty placeholder for now. It reads *"In-app notifications coming soon"*. Until it's
     live, keep up with your circle through its
     [needs](../needs/browse-needs.md), [schedule](../schedules/view-calendar.md), and
     [messages](start-thread.md) directly. This page describes how the in-app list is
@@ -38,8 +38,20 @@ change), and you choose which of those emails you receive.
 
 ## Where to find in-app notifications
 
-Open **Notifications** from the navigation — the **bell icon** (in the left sidebar on a
-computer, and in the top bar). Today it shows a "coming soon" message rather than a list.
+Open **Notifications** with the **bell icon**. Where it sits depends on your device and
+role:
+
+- **On a phone:** the bell is in the top bar, for everyone.
+- **Program staff on a computer:** the bell is in the top bar, next to your profile photo.
+- **Advocates on a computer:** the bell is at the bottom of the left sidebar.
+- **Families on a computer:** **Notifications** is an item in the left sidebar.
+- **Volunteers on a computer:** there's no bell yet — open it from your phone.
+
+Today it shows a "coming soon" message rather than a list.
+
+![An advocate's sidebar on a computer, with Notifications highlighted near the bottom.](../../assets/screens/notifications/notifications-bell.png)
+
+![On a phone, the bell icon in the top bar is highlighted.](../../assets/screens/notifications/notifications-bell-mobile.png)
 
 ## What in-app notifications will tell you
 
