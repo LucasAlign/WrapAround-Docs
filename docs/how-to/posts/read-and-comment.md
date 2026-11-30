@@ -1,48 +1,52 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-11-30
 ---
 
-<!-- @frontend verified live 2026-08-26 as WA_VOLUNTEER_USER against
-     https://demo.wraparound.lucasalign.com/feed. Correcting the draft: Posts (the
-     "Community Feed", at /feed) is NOT available to a plain support volunteer. Switching
-     the family dropdown to a family this account is only a plain volunteer on (not
-     Lead) drops "Posts" from the sidebar entirely, and navigating to /feed directly
-     shows "You don't have access to this page." It only worked when viewing the
-     account's own family, where it's Lead. Retargeting the audience to match, and
-     correcting composer details: there's no separate title field (a single "Share an
-     update..." box), and the comment box only appears after expanding the "N Comments"
-     row under a post. -->
+<!-- @backend: the frontend shows "Community Updates" in the sidebar only for advocates
+     and Lead Volunteers (layout.tsx nav). Admin and Coordinator navs don't include it.
+     Please confirm the audience below matches the posts API scoping. -->
 
 # Read & comment on posts
 
-**Who this is for:** Lead Volunteers, advocates, and program staff.
+**Who this is for:** Lead Volunteers and advocates.
 **When to use it:** To catch up on your family's news and join the conversation.
 **Before you start:** You've [accepted your invite and signed in](../account/accept-invite.md),
-and you're a Lead Volunteer, advocate, or staff member on the family.
+and you're a Lead Volunteer on the family or its advocate.
 
 !!! warning "Not available to every volunteer"
-    A support volunteer who isn't Lead on a family doesn't see **Posts** in the sidebar
-    for that family, and going to the feed directly shows "You don't have access to this
-    page." Posts is limited to Lead Volunteers, advocates, and program staff.
+    A support volunteer who isn't Lead on a family doesn't see **Community Updates** in the
+    sidebar for that family, and going to the page directly shows "You don't have access to
+    this page."
 
 ## What a post is
 
-A **post** is an update shared with your care circle — for example an announcement, a
-general update, a prayer request, or a celebration. Posts are a single freeform message
-(there's no separate title field). You can add a **comment** to join the conversation.
+A **post** is an update shared with your care circle: an announcement, a general update,
+a prayer request, or a celebration. Each post has a **Title** and a **Body**. You can add a
+**comment** to join the conversation.
+
+!!! warning "Posts are emailed to the whole care team"
+    New posts are emailed to the entire care team, including the full text. Leave out
+    parents' full names, email addresses, phone numbers and home addresses, and use a
+    child's initials instead of their full name.
 
 ## Steps
 
-1. Open **Posts** from the sidebar. This opens the **Community Feed**.
+1. Open **Community Updates** from the sidebar. On a phone, it's under **More** in the
+   bottom bar.
 
-    ![Community Feed page with a compose box and a posted update](img/community-feed-desktop.png)
+    ![The Community Updates page with Community Updates highlighted in the sidebar, the emailed-posts warning, the Title and Body compose box, and a pinned post.](../../assets/screens/read-and-comment/community-updates.png)
 
-2. Read the latest posts — newest first.
+    ![The Community Updates page on a phone, showing the compose box and a pinned post.](../../assets/screens/read-and-comment/community-updates-mobile.png)
+
+2. Read the latest posts, newest first. Some posts carry a **Pinned Post** label.
 3. To respond, click the **N Comments** row under a post to expand it, then type in
    **Write a comment…** and press **Enter** (or click the send arrow).
 
-    ![Expanded comments section on a post with a typed comment and a Write a comment box](img/post-comments-desktop.png)
+    ![A post with its comments expanded and the Write a comment box highlighted.](../../assets/screens/read-and-comment/post-comments.png)
+
+    ![The same expanded comments section on a phone, with the Write a comment box highlighted.](../../assets/screens/read-and-comment/post-comments-mobile.png)
 
 ## What you'll see
 
@@ -50,8 +54,7 @@ The circle's recent posts and their comments. Your comment appears under the pos
 the rest of the circle to see.
 
 !!! tip "A little encouragement goes a long way"
-    A quick reaction or kind comment on a celebration or prayer post means a lot to a
-    family.
+    A kind comment on a celebration or prayer post means a lot to a family.
 
 ## Related
 

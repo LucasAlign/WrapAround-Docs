@@ -1,12 +1,8 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-11-30
 ---
-
-<!-- @frontend verified 2026-08-27 against the dev instance, signed in as the demo
-Volunteer: Training page top confirmed live (screenshot shared with
-modules-and-progress.md); did not scroll to confirm the standalone "Resources Library"
-section described below this pass. -->
 
 # Access training resources
 
@@ -19,16 +15,39 @@ watch.
 
 ## Steps
 
-1. Open **Training** and select a module.
-2. Each module lists its **resources** — the supporting materials attached to it. A resource
-   can be a **video**, an **article**, a **link**, or a **PDF**. A standalone **Resources
-   Library** also appears on the Training page for materials not tied to a single module.
-3. Read or watch each resource, then return to the module to
-   [mark it complete](modules-and-progress.md).
+1. Open **Training**.
+2. Next to the module, click **Start** (or **Continue** if you've begun it, or **Review**
+   if you've finished it). The module opens on its own page.
+3. Work through the module's main material:
+    - A **video** plays right on the page. Watch at least 80% of it; skipping ahead
+      doesn't count.
+    - For **External Training Material**, click **Open Material** to open it in a new tab.
+      Keep the module page open while you read: the **Review time** bar fills as you go.
+4. Scroll down to **Additional Resources** for any extra materials attached to the module.
+   Each one is a **video**, an **article**, a **link**, or a **PDF**, and opens in a new
+   browser tab.
+
+    ![A training module page with the Open Material button, the Review time bar, Mark Complete, and the Additional Resources list below.](../../assets/screens/training-resources/module-resources.png)
+
+    ![The same training module page on a phone, scrolled to the Additional Resources list.](../../assets/screens/training-resources/module-resources-mobile.png)
+
+5. When the video or review time is done, click **Mark Complete** (see
+   [Find your modules & track progress](modules-and-progress.md)). Click
+   **Back to Training** to return to your list.
+
+    If your organization records required training for you, a required module shows
+    "Your required training is recorded through a group training session, by your
+    advocate, or by an administrator." instead of **Mark Complete**. You can still open
+    all of its resources.
+
+!!! note "Resources Library"
+    Materials that aren't tied to a single module appear in a **Resources Library** section
+    at the bottom of the Training page. It only shows when your organization has added
+    such materials.
 
 ## What you'll see
 
-The materials for the module, ready to open. Working through them is what prepares you to
+The materials for the module, ready to open. If a module has no main material yet, you'll see "No video or link has been assigned to this module yet." Working through them is what prepares you to
 serve a family well.
 
 !!! tip "Come back any time"

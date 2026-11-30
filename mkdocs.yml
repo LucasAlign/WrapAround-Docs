@@ -146,6 +146,7 @@ nav:
           - Trend chart: how-to/reports/trend-chart.md
           - Breakdown chart: how-to/reports/breakdown-chart.md
           - Layout elements (text & dividers): how-to/reports/layout-elements.md
+          - Billing by County: how-to/reports/billing-by-county.md
   - Reference:
       - Glossary: reference/glossary.md
       - Roles & permissions matrix: reference/permissions-matrix.md
