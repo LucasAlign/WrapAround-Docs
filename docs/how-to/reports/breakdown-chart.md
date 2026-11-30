@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-11-30
 ---
 
 # Breakdown chart
@@ -10,25 +11,25 @@ primary: frontend
 
 ## What it shows
 
-This chart groups your data into categories and counts each one, so you can compare them at a glance — for example, families by county, families by church, the mix of family statuses, or training completion by church. You choose what to group by and how to draw it, so a single chart type covers many different questions. You can add it to a report **more than once**, with each copy showing a different breakdown side by side.
+This chart groups your data into categories and counts each one, so you can compare them at a glance — for example, families by county, families by church, the mix of family statuses, families by home type or agency, or training completion by church. You choose what to group by and how to draw it, so a single chart type covers many different questions. You can add it to a report **more than once**, with each copy showing a different breakdown side by side.
 
 ## Options you can change
 
-While in Customize mode, select the gear (⚙) on the panel to adjust:
+Select **Options** (the gear icon) in the top-right corner of the panel to adjust it. You don't need to turn on **Edit Layout** first.
 
 - **Source** — choose **Families** or **Volunteers (training)**.
-- **Group by** (Families) — break families down by **County**, **Church**, **Status**, or **Active vs. inactive**.
-- **Display** (Volunteers) — show training as a **headcount** (trained vs. in progress) or as a **completion %** per church.
+- **Group by** (Families) — break families down by **County**, **Church**, **Status**, **Active vs. inactive**, **Home type**, **Family structure**, or **Agency**.
+- **Display** (Volunteers) — show training as a **Headcount** (trained vs. in progress) or as a **Completion %** per church.
 - **Chart type** — **Column bars**, **Horizontal bars**, or a **Donut**. (The donut is available for Families breakdowns.)
-- **Show top** — for open-ended groupings like church or county, limit the chart to the top few (for example, Top 8) or show all.
-- **Bar color** — pick the color for single-series bars.
-- **Show % of total** — annotate each bar, or the donut legend, with its share of the total.
+- **Show top** — for open-ended groupings (church, county, agency, and the Volunteers source), limit the chart to **Top 5**, **Top 8**, **Top 10**, or **Top 15**, or choose **All**.
+- **Bar color** — pick the color for the bars (Families source, bar charts only).
+- **Show % of total** — annotate each bar, or the donut legend, with its share of the total (Families source only).
 
-![Breakdown chart added to a report, with its options panel open showing Source (Families), Group by (County), Chart type (Column bars), Show top (All), Bar color swatches, and Show % of total](img/breakdown-chart-options-desktop.png)
+![A Breakdown chart's options open, showing Source (Families), Group by (County), Chart type (Column bars), Show top (All), Bar color swatches, and Show % of total.](../../assets/screens/breakdown-chart/breakdown-options.png)
 
 ## Which filters affect it
 
-**County** and **Church** apply and narrow which records are included. **Date range does not apply** — this chart reflects current totals (a family's status today, a church's volunteers today), and the app doesn't keep a history of when those changed, so there's no past window to count. The panel shows a small **"Date range N/A"** badge to make this clear.
+**County** and **Church** apply and narrow which records are included. **Date range does not apply** — this chart reflects current totals (a family's status today, a church's volunteers today), and the app doesn't keep a history of when those changed, so there's no past window to count. When a date range is set, the panel shows a small **Date range N/A** badge to make this clear.
 
 ## Tips & notes
 
