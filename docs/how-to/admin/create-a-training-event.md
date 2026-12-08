@@ -21,18 +21,21 @@ intended product rule before this page reaches ready. -->
 2. Select **New event**.
 
     ![The New event form, showing Title, Description, Format, Public city or region, Address, Time zone, Starts, Ends, Capacity and RSVP deadline fields.](../../assets/screens/create-a-training-event/new-event-form.png)
-3. Fill in the event:
-    - **Title** and **Description**.
-    - **Format**: **In person** or **Virtual**.
-    - **Public city or region**: shown on the public event page.
-    - **Address** (in person): emailed to attendees 48 hours before. It's never shown
-      publicly.
-    - **Meeting link** (virtual): emailed to attendees 15 minutes before the start.
-    - **Time zone**, **Starts** and **Ends**.
-    - **Capacity**: leave it blank for no limit.
-    - **RSVP deadline**: defaults to the start time.
-    - **Reminder emails**: how long before the start to send a reminder, for example
-      `24h` or `2d, 2h`. Leave it blank to use the default (24 hours).
+
+3. Fill in the event's fields:
+
+    | Field | What to enter |
+    |---|---|
+    | **Title** and **Description** | What the training is, as attendees will see it. |
+    | **Format** | **In person** or **Virtual**. |
+    | **Public city or region** | Shown on the public event page. |
+    | **Address** (in person) | Emailed to attendees 48 hours before. It's never shown publicly. |
+    | **Meeting link** (virtual) | Emailed to attendees 15 minutes before the start. |
+    | **Time zone**, **Starts** and **Ends** | When the event runs. |
+    | **Capacity** | Leave it blank for no limit. |
+    | **RSVP deadline** | Defaults to the start time. |
+    | **Reminder emails** | How long before the start to send a reminder, for example `24h` or `2d, 2h`. Leave it blank to use the default (24 hours). |
+
 4. Select **Create draft**. The event appears under **Drafts**. New events stay drafts
    until you publish them, so nobody can see or RSVP to it yet.
 5. When it's ready, select **Publish** on the event's row. You'll see **Event published**,
