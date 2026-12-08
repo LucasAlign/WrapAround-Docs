@@ -38,9 +38,9 @@ with WrapAround, using an email your church leaders can recognize helps them pla
 
     ![Cognito sign-up form with Email address, Name, Password, and Confirm password fields](img/volunteer-signup-form-desktop.png)
 
-    Your password needs to be at least 8 characters and include a number, an uppercase letter, and a special character — the form validates each requirement as you type.
+    The form tells you if your password doesn't meet the requirements.
 
-4. Choose **Sign up**. You'll be sent an email with a verification code. Enter it on the **Confirm your account** screen and choose **Confirm account**.
+4. Choose **Sign up**. You'll be sent an email with a verification code. Enter it on the **Confirm your account** screen and choose **Confirm account**. Can't enter the code? Use the link in the same email instead: see [Verify your email from a link](verify-your-email-from-a-link.md).
 
     ![Confirm your account screen with a Code field and Confirm account button](img/volunteer-signup-confirm-desktop.png)
 

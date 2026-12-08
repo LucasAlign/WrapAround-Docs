@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: backend
+last_reviewed: 2026-12-08
 ---
 
 # Troubleshooting
@@ -19,15 +20,13 @@ advocate.
 
 ## My temporary password expired or won't work
 
-The temporary password in an invite email is time-limited (**7 days**). If yours has
-expired, you don't need a new invite:
+The temporary password in an invite email is time-limited (**45 days**). If yours has
+expired or won't work, ask program staff to
+[resend your invite](../how-to/admin/onboarding.md#resend-an-invite). The new email has a
+fresh temporary password.
 
-1. On the sign-in screen, choose **Forgot your password?**
-2. Enter the **same email** the invite was sent to and follow the steps to set your own
-   password.
-
-If that doesn't work, ask staff to **resend** a fresh invite, which issues a new
-temporary password.
+**Forgot your password?** on the sign-in screen doesn't work until you've signed in once
+and set your own password, so it can't replace an expired invite.
 
 ## I can't sign in
 
@@ -39,10 +38,10 @@ temporary password.
 
 ## I'm signed in but can't see my family
 
-- As a **volunteer**, you only see the family you're **assigned** to. If you see nothing,
+- As a **volunteer**, you only see the families you're **assigned** to. If you see nothing,
   you may not be assigned yet — ask staff to
   [assign you to a family](../how-to/admin/volunteers-and-advocates.md#assign-a-volunteer-to-a-family).
-- Seeing only one family when you expected more is usually **correct** for a volunteer.
+- Seeing fewer families than you expected is usually **correct** for a volunteer.
   → [Roles & who sees what](../concepts/roles-and-visibility.md)
 
 ## I finished training but still can't serve
