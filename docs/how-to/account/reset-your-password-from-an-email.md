@@ -32,18 +32,14 @@ code and a **Reset your password** button.
    **1 hour**.
 3. On the **Reset your password** page, check that the email after **Choose a new password
    for** is yours.
-4. Type a **New password**. Each requirement turns green as you meet it:
-    - At least 8 characters
-    - An uppercase letter
-    - A lowercase letter
-    - A number
-    - A symbol
+4. Type a **New password**. The page lists the password requirements under the field, and
+   each one turns green as you meet it.
 5. Type it again in **Confirm new password**.
 6. Select **Set new password**.
 
-    ![The Reset your password page for a sample address, with every password requirement met and the Set new password button outlined.](../../assets/screens/reset-your-password-from-an-email/reset-password-page.png)
+    ![The Reset your password page for a sample address, with the password requirements blurred and the Set new password button outlined.](../../assets/screens/reset-your-password-from-an-email/reset-password-page.png)
 
-    ![The Reset your password page on a phone, with Set new password outlined.](../../assets/screens/reset-your-password-from-an-email/reset-password-page-mobile.png){ width="320" }
+    ![The Reset your password page on a phone, with the password requirements blurred and Set new password outlined.](../../assets/screens/reset-your-password-from-an-email/reset-password-page-mobile.png){ width="320" }
 
 ## What you'll see
 
