@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-12-09
 ---
 
 <!-- @backend verified: a "community" IS a family (1:1 merge); the family is the WrapAround
@@ -22,9 +23,9 @@ In WrapAround a **family** *is* the care circle — everything else is organized
 around it. A family record holds its **parents** and **children**, with one parent set as
 the **primary contact**. Each family also contains lots of information regarding the family and how they can be served.
 
-## Add a family - Admin only
+## Add a family (Admins and Coordinators)
 **NOTE:**
-While working in this new family page your changes will be saved as you go. This means you can refresh, navigate to other pages or tabs to look up information and when you return your changes will still be there. There will be a small message at the top of the page saying "Restored your unsaved draft from 9:19 PM. Nothing has been created yet." This prompt will have an option to clear all fields. If you want to discard all of your changes instead of having them saved as a draft, go to the bottom of the page and click cancel. The information you have filled in is saved locally in your browser, it will survive a refresh, but it will **not** survive closing and re-opening the tab.
+While working in this new family page your changes will be saved as you go. This means you can refresh, navigate to other pages or tabs to look up information and when you return your changes will still be there. When you come back, a small message at the top of the page says "Restored your unsaved draft from 9:19 PM. Nothing has been created yet." Click **Start over** on that message to clear every field. To discard your changes instead of keeping them as a draft, click **Cancel** at the bottom of the page. The information you have filled in is saved locally in your browser, it will survive a refresh, but it will **not** survive closing and re-opening the tab.
 
 1. Open **Families** and choose **New Family**.
 2. Fill in, at minimum, the **Family Name** and **Primary Contact** information.
@@ -43,9 +44,10 @@ previously documented. -->
 ## Update a family
 
 1. Open the family from **Families**.
-2. Click on **Edit Details** in the top right.
+2. Click **Edit Details** in the top right.
 3. Make any changes you want.
-4. **Save** your changes by clicking **Save changes** in the top right.
+4. Click **Save Changes** in the top right, then **Save Changes** again in the
+   **Save changes?** confirmation.
 
 ## Add a parent or child to a family
 
@@ -78,15 +80,15 @@ badge in the Household list.
 
 ## Family photo
 
-### Adding or Updating a photo
-1. Open the family,
-   - if the family has no photo hover over the photo box and click **Add**.
-   - if the family has an out-of-date photo, hover over the existing photo and click **Change**.
-2. Choose the new image and confirm to upload.
+### Add or change a photo
+1. Open the family. The photo sits beside the **Family Bio** at the top of the page.
+2. Click **Add a family photo** (or **Change family photo** if it already has one).
+3. Choose an image. JPEG, PNG, WebP or HEIC files up to 10 MB work. You'll see
+   "Family photo updated" when it's saved.
 
-### Removing a family photo
-1. Open the Family.
-2. Hover over the family photo and click remove.
+### Remove a family photo
+1. Open the family.
+2. Click **Remove** below the photo. You'll see "Family photo removed".
 
 !!! warning "Never use real PII in examples or templates you share"
     Family information is sensitive. Keep any exported or filled-in CSV files secure and out
