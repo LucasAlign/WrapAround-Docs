@@ -1,19 +1,27 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-12-09
 ---
 
 <!-- @frontend verified 2026-08-27 against the dev instance, signed in as the demo
 Coordinator: Overview tab, county-scoped Impact at a Glance tiles, and the same
 nav tabs as Central Admin all confirmed live. -->
 
+<!-- docs-agent 2026-12-09: corrected the scoping claim. Align-Core utils/auth.ts gives the
+Coordinators group the same backend access as Admins (no county scoping); the frontend
+narrows views client-side only, seeding the dashboard's county filter from the coordinator's
+own counties (pages/dashboard.tsx useDefaultCountyFilter, components/county-scope-picker.tsx).
+Live check as the demo Coordinator: "Showing 3 Counties" filter, Quick Links panel. -->
+
 # Getting started for coordinators
 
 As a **coordinator** you have the same full access as program staff, with a view focused on
-managing your **county**. You can see and manage every family — every API call the app
-makes is automatically scoped to your county, so you never need to filter it yourself.
+managing your **county**. You can see and manage every family in every county. Your
+dashboard starts filtered to your own county (or counties), and you can change that filter
+whenever you need a wider view.
 
-![Your coordinator dashboard after signing in — Overview tab, scoped to your county.](img/coord-dashboard-desktop.png)
+![Your coordinator dashboard after signing in — Overview tab, filtered to your county.](img/coord-dashboard-desktop.png)
 
 ## Your first day, step by step
 
@@ -22,16 +30,20 @@ makes is automatically scoped to your county, so you never need to filter it you
 2. **Finish your profile.** Add your details and photo.
    → [Update your profile](../how-to/account/update-profile.md)
 3. **Get your bearings on Overview.** Your dashboard opens on **Overview** — a
-   draggable panel grid with "Impact at a Glance" stats (Families, Partner Churches,
-   Volunteers, Advocates, Foster Children Served), a searchable **Service at a Glance**
-   database panel (volunteers, advocates, families, churches — all scoped to your county
-   by default), a Prayer Spotlight, and a To-Do panel.
+   panel grid you can rearrange with **Edit layout**. It has **Impact at a Glance** stats
+   (Families, Partner Churches, Volunteers, Advocates, Foster Children Served), **Quick
+   Links** for adding a volunteer or family and sending invite links, a searchable
+   **Service at a Glance** panel (volunteers, advocates, families, churches), a Prayer
+   Spotlight, and a To-Do panel. The **Showing** filter at the top right starts on your
+   county; open it to pick other counties, or clear it to see every county.
+
+    ![The coordinator Overview, with the Showing county filter highlighted at the top right.](../assets/screens/coordinators/overview-county-filter.png)
+
 4. **Know your nav.** Across the top: **Overview, Volunteers/Advocates, Churches,
    Counties, Families, Training Management, Admin Management, Reports & Impact,
-   Settings.** These are the same tabs a Central Admin sees — the difference is every
-   page is filtered to your county behind the scenes, not by anything you configure.
+   Settings.** These are the same tabs a Central Admin sees.
 5. **Learn the county-wide workflows.** Day to day, your work is the same as program
-   staff, just automatically scoped to your county:
+   staff, focused on your county:
    - [Onboard a family & invite people](../how-to/admin/onboarding.md)
    - [Manage families & people](../how-to/admin/families-and-people.md)
    - [Manage volunteers & advocates](../how-to/admin/volunteers-and-advocates.md)

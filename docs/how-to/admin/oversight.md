@@ -1,11 +1,17 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-12-09
 ---
 
 <!-- @backend verified: every import/key operation is written to the audit log; the audit
-     log is visible to Admins and Coordinators, not to advocates or volunteers. Training
-     completion auto-promotes a trainee to "trained, not active" pending activation. -->
+     log is visible to Admins and Coordinators, not to advocates or volunteers. -->
+
+<!-- docs-agent 2026-12-09: Align-Core no longer has a trained_not_active onboarding state or
+     any auto-promotion on training completion (no reference in src/). A volunteer becomes
+     active through their volunteer status (category active / NULL, #455). The Volunteer
+     Progress matrix (training-management.tsx) has Search volunteer…, Filter by role and
+     Filter by status (Not started / In progress / Completed) controls. -->
 
 <!-- @frontend verified 2026-08-27 against the dev instance, signed in as the demo
 Central Admin: Reports & Impact (route /dashboard/reports) with county/church filters
@@ -35,8 +41,11 @@ See who has completed which training modules at a glance.
 
 1. Open **Training Management** and stay on the **Volunteers** tab to see the
    **Volunteer Progress** matrix.
-2. Find people who are **trained but not yet active** and
-   [activate them](volunteers-and-advocates.md#activate-a-trained-volunteer).
+2. Narrow it with the search box, the role filter (**All roles**, **Volunteers**,
+   **Advocates**) and the status filter (**Not started**, **In progress**, **Completed**).
+3. When someone has **Completed** their training, finishing training doesn't change their
+   status on its own. Open them under **Volunteers/Advocates** and set their **Volunteer
+   Status** to the one your organization uses for active volunteers.
 
 ![The Volunteer Progress matrix under Training Management.](img/oversight-training-matrix-desktop.png)
 
