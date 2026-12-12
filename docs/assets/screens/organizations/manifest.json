@@ -1,0 +1,17 @@
+[
+  {
+    "role": "admin",
+    "shot": "churches-add-church",
+    "file": "/home/user/WrapAround-Docs/docs/assets/screens/organizations/churches-add-church.png"
+  },
+  {
+    "role": "admin",
+    "shot": "add-new-church-dialog",
+    "file": "/home/user/WrapAround-Docs/docs/assets/screens/organizations/add-new-church-dialog.png"
+  },
+  {
+    "role": "admin",
+    "shot": "churches-edit-church",
+    "file": "/home/user/WrapAround-Docs/docs/assets/screens/organizations/churches-edit-church.png"
+  }
+]
