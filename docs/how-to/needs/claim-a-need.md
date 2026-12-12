@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-11
+last_reviewed: 2026-12-12
 ---
 
 <!-- @backend verified 2026-11-11 against Align-Core main (aa05130),
@@ -13,7 +13,10 @@ last_reviewed: 2026-11-11
 <!-- @frontend verified 2026-11-11 against Align-FrontEnd main (701b73b): pages/needs.tsx
      (one-off review dialog #623, CTA from lib/volunteer-labels.ts), and
      components/recurring-claim-dialog.tsx. Button shot captured live on dev as the demo
-     advocate. The demo volunteer account is paused in dev, so its view wasn't captured. -->
+     advocate. Re-verified 2026-12-12 against Align-FrontEnd main (a44914f): toasts in
+     pages/needs.tsx + recurring-claim-dialog.tsx, and the schedule day popup's
+     "Request cover" / "Give up" actions (pages/schedule.tsx, #619). Pick-dates shots
+     captured live as the demo lead volunteer. -->
 
 # Claim a need
 
@@ -44,15 +47,23 @@ can then see it's covered and pick up something else.
 5. Confirm what you're signing up for:
     - **One-time need:** a **Volunteer for this?** summary shows the family, the task, and the
       date. Tap **Yes, sign me up**, or **Not yet** to back out.
-    - **Recurring need:** a list of upcoming dates opens. Tap **I can help** next to a date,
-      then **Confirm commitment**. To take every date, tap **I can help with every date**,
-      then **Claim series**. For the full steps, see
-      [Sign up for a slot](../schedules/sign-up-slot.md).
+    - **Recurring need:** a list of upcoming dates opens under **Pick the dates you can
+      help**. Tap **I can help** next to a date, then **Confirm commitment**. To take every
+      date, tap **I can help with every date**, then **Claim series**. Tap **Close** to back
+      out. For the full steps, see [Sign up for a slot](../schedules/sign-up-slot.md).
+
+    ![The recurring-need dialog listing upcoming dates, with I can help outlined next to the first date.](../../assets/screens/claim-a-need/step-5-pick-dates.png)
+
+    ![The same dialog on a phone, with I can help outlined next to the first date.](../../assets/screens/claim-a-need/step-5-pick-dates-mobile.png)
 
 ## What you'll see
 
-- A **Thank you for volunteering!** message.
-- Your name appears under **Filled by** on the card. Once enough volunteers have signed up,
+- A confirmation message: **Thank you for volunteering!** for a one-time need, **You're
+  signed up for this day** for one date, or **You've claimed the whole series** for every
+  date.
+- A confirmation email. If the need has a date and time, it includes a calendar invite.
+- If you took a one-time need or a whole series, your name appears under **Filled by** on
+  the card. (A single date of a recurring need shows on your Schedule instead.) Once enough volunteers have signed up,
   the need moves from **Available** to **Covered**.
 - The need appears on your [Schedule](../schedules/view-calendar.md) so you can find it again.
 
@@ -61,9 +72,11 @@ can then see it's covered and pick up something else.
     **Childcare approval required** and you can't claim it. Ask your coordinator about approval.
 
 !!! tip "Plans change"
-    If you can't make it after all, open the date on your Schedule and use
-    [**Request coverage**](request-coverage.md) as early as you can. That asks the care
-    community to find someone else. You can't remove yourself from a need.
+    If you can't make it after all, open the date on your Schedule as early as you can:
+
+    - **Request cover** [asks the care community](request-coverage.md) to find someone
+      else. You stay signed up until someone takes over.
+    - **Give up** removes you from that date, and the slot reopens for others.
 
 ## When you're done
 

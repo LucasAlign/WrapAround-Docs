@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-11
+last_reviewed: 2026-12-12
 ---
 
 <!-- @frontend verified 2026-11-11 against Align-FrontEnd main (701b73b): pages/needs.tsx,
@@ -10,9 +10,10 @@ and live on dev as the demo advocate. Non-staff viewers see "Ways to Help" and t
 Available / Covered / Completed / Recurring; admins and coordinators keep Needs Board and
 Open / Filled / Closed. -->
 
-<!-- @backend: confirm the scope sentence in step 1 — a volunteer sees needs only for the
-families they're assigned to (volunteer_families, #180), switching between them with the
-family picker. -->
+<!-- @backend verified 2026-12-12 against Align-Core main (ce077d4), utils/auth.ts
+getServiceableFamilyIds: a volunteer's scope is every family in volunteer_families
+(#180), minus archived families (#449); paused/disabled volunteers get none
+(scopeSuspended, #455). -->
 
 # Browse open needs
 
@@ -51,13 +52,13 @@ A list of your family's needs, with the ones that still need help on the **Avail
 tab. When you find one you can do, [claim it](claim-a-need.md).
 
 !!! note "Program staff see different labels"
-    Admins and coordinators open a family's **Needs** tab from **Families**. The page is
-    called **Needs Board** there, and the tabs read **Open**, **Filled**, **Closed**, and
-    **Recurring**. They mean the same thing as **Available**, **Covered**, and **Completed**.
+    Admins and coordinators open a family from **Families** and switch to its **Needs**
+    tab. There the tabs read **Open**, **Filled**, **Closed**, and **Recurring**. They mean
+    the same thing as **Available**, **Covered**, and **Completed**.
 
-!!! tip "No filters yet"
-    You can't filter needs by type or date yet. Use the tabs to find the ones you can still
-    pick up.
+!!! tip "Filtering"
+    The **Available**, **Covered**, and **Completed** tabs have no filters. On the
+    **Recurring** tab, use **Need type** to show one type at a time.
 
 ## Related
 

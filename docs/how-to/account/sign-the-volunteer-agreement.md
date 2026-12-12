@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-02
+last_reviewed: 2026-12-12
 ---
 
 # Sign the volunteer agreement
@@ -14,7 +14,11 @@ When your program has a volunteer agreement in place, WrapAround shows it to you
 anything else. You can't open the rest of the app until you sign it, and that includes the
 onboarding steps if you haven't finished them yet.
 
-<!-- @backend: confirm the roles that must sign. The frontend gate (isVolunteerAgreementRole) covers volunteer, lead_volunteer and church_advocate, and exempts admins, families, and anyone acting as an advocate. Align-Core's POST /agreements/{id}/sign for the volunteer audience should be checked for the same scope. -->
+<!-- @backend verified 2026-12-12: Align-Core POST /agreements/{id}/sign
+     (handleVolunteerSign) signs the caller only, rejects family accounts and anyone without a
+     volunteer record (403), and returns 409 when this version is already signed. The frontend
+     gate (isVolunteerAgreementRole) asks volunteers, lead volunteers and advocates to sign and
+     exempts admins, families and a coordinator acting as an advocate. -->
 
 ## Steps
 
@@ -29,7 +33,8 @@ onboarding steps if you haven't finished them yet.
 ## What you'll see
 
 WrapAround records your signature and takes you to **Onboarding** if you haven't finished
-it, or to your **dashboard** if you have. You also get a "for your records" email with the
+it, or to your home page if you have. If you opened a training session link (for example
+to join an event you RSVP'd to), you go straight back to that session. You also get a "for your records" email with the
 text you signed, as a PDF and in the message.
 
 If you finish onboarding by signing, you don't need a separate step to mark it complete.
