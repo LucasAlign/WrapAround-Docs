@@ -28,12 +28,14 @@ they must have signed the current participation agreement.
     ![The family page header with the Change Status button highlighted.](../../assets/screens/change-a-familys-status/change-status-button.png)
 
     ![On a phone, Change Status sits beside the status badge under the family name.](../../assets/screens/change-a-familys-status/change-status-button-mobile.png)
+
 3. In the **Change status** list, click the status the family moves into. Inactive
    statuses sit at the bottom, shown in red.
 
     ![The Change status list, with an inactive status shown in red at the bottom.](../../assets/screens/change-a-familys-status/change-status-list.png)
 
     ![The Change status list on a phone.](../../assets/screens/change-a-familys-status/change-status-list-mobile.png)
+
 4. If you picked an inactive status, confirm in the **Move … to …?** dialog by clicking
    **Move to** *status*.
 
