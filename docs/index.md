@@ -1,3 +1,11 @@
+---
+last_reviewed: 2026-12-13
+---
+
+<!-- verified 2026-12-13: volunteers can serve one or several families (Align-Core
+volunteer_families, #180); every linked page exists; added the Coordinator and Family paths, which had get-started pages
+but no card. -->
+
 # Welcome to WrapAround Help
 
 WrapAround helps foster and adoptive families and the people who support them — the
@@ -9,7 +17,8 @@ Pick the path that matches your role:
 
 -   :material-hand-heart: **I'm a Volunteer**
 
-    Support one family — claim needs, sign up for the schedule, message the team.
+    Support the families you're assigned to — claim needs, sign up for the schedule, message
+    the team.
 
     [Get started →](get-started/volunteers.md)
 
@@ -24,6 +33,18 @@ Pick the path that matches your role:
     Lead a case for your church and coordinate the families you serve.
 
     [Get started →](get-started/advocates.md)
+
+-   :material-map-marker-radius: **I'm a Coordinator**
+
+    Oversee the families, churches, and volunteers in your county.
+
+    [Get started →](get-started/coordinators.md)
+
+-   :material-home-heart: **I'm a Family**
+
+    Ask for support, sign your agreement, and connect with your care circle.
+
+    [Get started →](get-started/families.md)
 
 </div>
 
