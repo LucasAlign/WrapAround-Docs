@@ -1,42 +1,53 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-11
+last_reviewed: 2026-12-13
 ---
 
-<!-- @frontend verified live 2026-08-26 as WA_VOLUNTEER_USER against
-     https://demo.wraparound.lucasalign.com, and against need-detail-dialog.tsx in
-     Align-FrontEnd. Correcting the draft substantially: there is no self-service
-     "Withdraw" button for a plain volunteer on their own claim — coverageControl() in
-     the source only ever renders a "Request coverage" action for the claim holder
-     (see request-coverage.md, already written by the other agent this session). The
-     only way a claim is released outright is a Lead Volunteer / advocate / staff member
-     "excusing" the volunteer for that day (recurring needs) or unassigning/deleting the
-     need (one-time needs) — both require canManage. Retargeting this page's audience
-     accordingly and pointing plain volunteers to request-coverage.md instead.
-     Re-verified 2026-11-11 against Align-FrontEnd main (701b73b): need-detail-dialog.tsx
-     still offers the claim holder only "Request coverage"; "Excuse from this day",
-     the "Excuse" confirm and "excused this day" are unchanged. Note: the backend
-     (Align-Core care handler DELETE /need-claims/{id}) does let a volunteer delete their
-     own claim; the UI just doesn't expose it. -->
+<!-- @frontend verified 2026-12-13 against Align-FrontEnd main (a44914f): a plain volunteer
+     now has a self-service "Give up" button on their own claim in the Schedule day popup
+     and agenda list (pages/schedule.tsx DayRow, #619; title "Remove yourself from this
+     day"). It opens a "Give up this day?" confirmation (confirm "Give up this day", cancel
+     "Never mind"); success toast "You've been removed from this day". A whole-series claim
+     is excused for that date only; a single-day claim is deleted. Manager labels below
+     ("This day", "Cover a series volunteer for this day", "Excuse from this day",
+     "Excuse", "excused this day", "Assign volunteers") are unchanged. -->
+
+<!-- @backend verified 2026-12-13 against Align-Core care handler DELETE
+     /wraparound/need-claims/{id}: the claim holder, an admin, or a manager of the family
+     (advocate / lead) may remove a claim or, with ?occurrence_date=, excuse a series claim
+     from one date. -->
 
 # Withdraw a claim
 
-**Who this is for:** Lead Volunteers, advocates, and program staff — the people who can
-release someone else's claim outright.
-**When to use it:** A volunteer can no longer do a need they claimed and nobody has
-picked up their [coverage request](request-coverage.md), so you need to free the slot
-for someone else.
-**Before you start:** The need is [claimed](claim-a-need.md) by the volunteer you're
-releasing.
+**Who this is for:** Volunteers giving up a day they signed up for, and lead volunteers,
+advocates, and program staff releasing someone else.
+**When to use it:** You (or a volunteer you manage) can no longer do a need, and the slot
+should go back to the open list for someone else.
+**Before you start:** The need is [claimed](claim-a-need.md). If you might still make it,
+[request coverage](request-coverage.md) instead. That keeps you signed up while you look
+for backup.
 
-!!! warning "If you're the volunteer who claimed it"
-    You can't withdraw your own claim directly. Use
-    [**Request coverage**](request-coverage.md) instead — it asks the care community for
-    a replacement while you keep the slot. If you truly can't do it and no one steps in,
-    ask a Lead Volunteer, advocate, or staff member to release you using the steps below.
+## Give up your own day
 
-## Steps
+1. Go to **Schedule** and click the day you're signed up for.
+2. Find your need. It shows **You're in**. Click **Give up**.
+
+    ![The Schedule agenda list with a need marked You're in, and the Give up button outlined.](../../assets/screens/withdraw-a-claim/give-up-button.png)
+
+    ![The same agenda list on a phone, with Give up outlined.](../../assets/screens/withdraw-a-claim/give-up-button-mobile.png){ width="320" }
+
+3. Read the **Give up this day?** message, then click **Give up this day**.
+
+    ![The Give up this day? confirmation, saying the slot reopens for others to claim.](../../assets/screens/withdraw-a-claim/give-up-confirm.png)
+
+    ![The Give up this day? confirmation on a phone.](../../assets/screens/withdraw-a-claim/give-up-confirm-mobile.png){ width="320" }
+
+A **You've been removed from this day** message confirms it. For a recurring need you
+signed up for as a whole series, you're only off that one day. You stay on every other
+day.
+
+## Release someone else (leads, advocates, and staff)
 
 ### For a recurring need (one occurrence)
 
@@ -67,10 +78,8 @@ releasing.
 - **One-time need:** the need returns to the **Open** list for someone else to claim.
 
 !!! tip "Coverage requests come first"
-    Most of the time, a volunteer who can't make it uses
-    [**Request coverage**](request-coverage.md) themselves — it notifies the care
-    community without giving up their slot. Reach for this page only when that hasn't
-    worked and the slot genuinely needs to be freed.
+    If there's a chance you can still go, use [**Request cover**](request-coverage.md)
+    first. It asks the care community for backup without giving up your slot.
 
 ## Related
 
