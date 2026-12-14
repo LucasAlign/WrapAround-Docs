@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-12
+last_reviewed: 2026-12-14
 ---
 
 # Upload your photo
@@ -14,7 +14,8 @@ you have a photo on the device you're using.
 ## Steps
 
 1. Open **Profile Settings**: select your name and picture at the bottom of the sidebar on
-   a computer, or tap your profile picture in the top-right corner on a phone.
+   a computer, or tap your profile picture in the top-right corner on a phone. (Program
+   staff: select your picture in the top-right corner, or **Settings**.)
 2. Under **Profile Photo**, select **Upload photo** (or **Replace photo** if you already
    have one).
 

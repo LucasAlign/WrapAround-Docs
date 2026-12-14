@@ -1,25 +1,27 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-12
+last_reviewed: 2026-12-14
 ---
 
 # Create a one-time need
 
 **Who this is for:** Advocate, Lead Volunteer, Program staff
 **When to use it:** To ask for help with a specific, non-repeating task — a meal, a ride, supplies.
-**Before you start:** Nothing — you can post a need for any family you serve.
+**Before you start:** Nothing — you can post a need for any family you serve as an advocate,
+or any family you lead as a lead volunteer.
 
 ## Steps
 
-1. Go to **Needs** in the menu (or open the family and go to its **Needs** tab), then select
-   **Post a Need**.
+1. Go to **Needs** in the menu (program staff: open the family from **Families** and go to
+   its **Needs** tab), then select **Post a Need**.
 
     ![The needs page with the Post a Need button outlined.](../../assets/screens/create-a-one-time-need/post-a-need-button.png)
 
     ![The needs page on a phone, with the Post a Need button outlined.](../../assets/screens/create-a-one-time-need/post-a-need-button-mobile.png){ width="320" }
 
-2. Under **1. Who needs help?**, pick the **Family** the need is for.
+2. Under **1. Who needs help?**, pick the **Family** the need is for. It starts on the family
+   you're currently viewing.
 3. Under **2. What do they need?**, enter a **Title** (for example, "Thursday evening meal").
    Optionally add a **Description**, then choose a **Category** and set **Volunteers needed**.
 
@@ -42,13 +44,14 @@ last_reviewed: 2026-11-12
 ## What you'll see
 
 A **Need posted successfully** message appears. If you left **Assign volunteers** blank, the
-need shows as open on the needs board until someone claims it. See
+need shows on the **Available** tab (**Open** for program staff) until someone claims it. See
 [Claim a need](../needs/claim-a-need.md).
 
 !!! info "Who gets an email"
     If you leave **Assign volunteers** blank, the volunteers who serve the family get a
-    **New needs** email asking for help. If you assign someone when you post the need, that email isn't
-    sent, because the need is already covered.
+    **New needs** email asking for help. If you assign someone when you post the need, the
+    volunteers aren't emailed, because the need is already covered. The family's contacts get
+    their own copy either way.
 
 ## Related
 

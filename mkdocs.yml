@@ -125,6 +125,7 @@ nav:
           - Notifications: how-to/messaging/notifications.md
       - Posts:
           - Read & comment on posts: how-to/posts/read-and-comment.md
+          - Share an update with the care team: how-to/posts/share-an-update.md
       - Training:
           - Find your modules & track progress: how-to/training/modules-and-progress.md
           - Access training resources: how-to/training/resources.md
@@ -137,6 +138,7 @@ nav:
           - Manage counties: how-to/admin/manage-counties.md
           - Onboard a family & invite people: how-to/admin/onboarding.md
           - Send an invite link: how-to/admin/send-an-invite-link.md
+          - Reinvite volunteers who haven't signed in: how-to/admin/reinvite-volunteers.md
           - Manage training modules: how-to/admin/training-management.md
           - Create a training event: how-to/admin/create-a-training-event.md
           - Change a user's role: how-to/admin/change-a-users-role.md

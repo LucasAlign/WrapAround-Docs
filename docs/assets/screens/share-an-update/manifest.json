@@ -1,0 +1,22 @@
+[
+  {
+    "role": "advocate",
+    "shot": "send-an-update",
+    "file": "docs/assets/screens/share-an-update/send-an-update.png"
+  },
+  {
+    "role": "advocate",
+    "shot": "compose-post",
+    "file": "docs/assets/screens/share-an-update/compose-post.png"
+  },
+  {
+    "role": "advocate",
+    "shot": "send-an-update-mobile",
+    "file": "docs/assets/screens/share-an-update/send-an-update-mobile.png"
+  },
+  {
+    "role": "advocate",
+    "shot": "compose-post-mobile",
+    "file": "docs/assets/screens/share-an-update/compose-post-mobile.png"
+  }
+]
