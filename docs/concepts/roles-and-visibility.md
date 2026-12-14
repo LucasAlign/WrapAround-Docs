@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: backend
+last_reviewed: 2026-12-14
 ---
 
 <!-- @frontend verified 2026-08-28: filled in the Family row's "What they typically do"
@@ -24,25 +25,27 @@ The names below are the labels shown on your role badge in the app.
 |---|---|---|
 | **Central Admin** (program staff) | **Every** family and all data | Set up and manage everything; full access |
 | **Coordinator Admin** | **Every** family (same access as Central Admin) | Admin-level access, focused on managing their county |
-| **Church Advocate** | Every family served by **their church** | Coordinate care across their church's families |
-| **Support Volunteer** | **One** family — the one they're assigned to | Claim needs, keep an eye on the schedule, message the team |
+| **Church Advocate** | Every family served by **their church**, plus any family they're individually assigned to | Coordinate care across their church's families |
+| **Support Volunteer** | **Only** the families they're assigned to (one or more) | Claim needs, keep an eye on the schedule, message the team |
 | **Family** | **Their own** family only | View their own needs and schedule, message the team; can't create or manage needs |
 
 ## How your scope is decided
 
 - **Admins and Coordinators** aren't scoped — they see all families.
 - **Advocates** are scoped to their **church**: they can see every family whose *serving
-  church* is theirs. An advocate isn't tied to a single family.
-- **Volunteers** are scoped to the **one family** they're assigned to. A volunteer cannot
-  see another family's needs, schedule, messages, or posts.
+  church* is theirs, plus any family they've been individually assigned to. An advocate
+  isn't tied to a single family.
+- **Volunteers** are scoped to the **families they're assigned to** — one or more. A volunteer
+  cannot see the needs, schedule, messages, or posts of a family they don't serve.
 - **Families** (self-registered parents) are scoped to **their own family record** only.
 
-> **Lead Volunteer.** A volunteer can be marked as the **Lead Volunteer** for their family.
-> Leads get extra abilities *within that one family* — such as creating or removing needs —
-> but they're still limited to that single family like any other volunteer.
+> **Lead Volunteer.** A volunteer can be marked as the **Lead Volunteer** for a family they
+> serve. Leads get extra abilities *within the family they lead* — such as creating or removing
+> needs — but not in any other family they serve, and they're still limited to their assigned
+> families like any other volunteer.
 
 ## Why it works this way
 
-Family information is sensitive. The rule that a volunteer only ever sees their own family
+Family information is sensitive. The rule that a volunteer only ever sees the families they serve
 is enforced in the backend on every request, so it holds no matter what any screen happens
 to show.

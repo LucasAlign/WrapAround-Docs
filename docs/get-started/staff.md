@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-12-14
 ---
 
 <!-- @frontend verified 2026-08-27 against the dev instance, signed in as the demo
@@ -49,8 +50,8 @@ whole program.
 
 - Every import and key action is recorded in the **audit log**, so there's always a record
   of who changed what.
-- Volunteers see **only their assigned family** — assign carefully, since that assignment
-  is what scopes their access.
+- Volunteers see **only the families they're assigned to** — assign carefully, since that
+  assignment is what scopes their access.
 
 ## Related
 

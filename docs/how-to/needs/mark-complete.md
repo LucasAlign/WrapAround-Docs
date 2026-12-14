@@ -1,16 +1,8 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-11
+last_reviewed: 2026-12-14
 ---
-
-<!-- @frontend verified 2026-11-11 against Align-FrontEnd main (701b73b): there is no
-     "Mark complete" button. Closing out a need goes through the Edit Need modal
-     (components/need-modal.tsx): a Status dropdown with Open / Filled / Closed, then
-     Save Changes. The pencil ("Edit need") icon shows only when useCanManageCareItems()
-     is true (admins, coordinators, advocates, lead volunteers). Tab labels follow
-     lib/volunteer-labels.ts: Covered / Completed for non-staff, Filled / Closed for
-     admins and coordinators. Screenshots captured live on dev as the demo advocate. -->
 
 # Mark a need complete
 

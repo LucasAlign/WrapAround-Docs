@@ -1,0 +1,17 @@
+[
+  {
+    "role": "admin",
+    "shot": "registration-column",
+    "file": "docs/assets/screens/reinvite-volunteers/registration-column.png"
+  },
+  {
+    "role": "admin",
+    "shot": "reinvite-button",
+    "file": "docs/assets/screens/reinvite-volunteers/reinvite-button.png"
+  },
+  {
+    "role": "admin",
+    "shot": "reinvite-preview",
+    "file": "docs/assets/screens/reinvite-volunteers/reinvite-preview.png"
+  }
+]
