@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-12-08
 ---
 
 <!-- @backend verified: completing all assigned modules auto-promotes a trainee to
@@ -25,6 +26,27 @@ you serve.
    You'll see your **modules** and your progress on each.
 2. Open a module to work through it, then tap **Mark Complete** when you're done.
 3. Repeat until every assigned module shows as complete. Your progress updates as you go.
+
+## If your organization doesn't allow self-training
+
+Some organizations record required training only at group sessions. When yours does, the
+top of your **Training** page says "Your required training will be recorded with your
+advocate or at a group session." Instead of a list of required modules, the **Required**
+section shows a notice:
+
+- It opens with your organization's name followed by **does not allow self-training.**
+  All training must be completed in a group training session. Check the training events listed above it, or ask your
+  advocate or coordinator when the next group training event is.
+- If you've attended a training and your status still shows untrained, contact your
+  church advocate. Their name, email and phone number are listed in the notice when
+  WrapAround has them.
+- The notice also shows how many of your required modules have been recorded so far.
+
+You can still open any **Optional** modules yourself.
+
+<!-- @backend: confirm the advocate contact list in this notice. FE #851 says GET
+/volunteers/advocates returns nothing to a volunteer until Align-Core#568 ships, so the
+list may be empty for now. -->
 
 ## What happens when you finish
 

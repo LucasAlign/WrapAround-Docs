@@ -27,7 +27,7 @@ signed in (FORCE_CHANGE_PASSWORD). Staff re-issue with "Send New Temp Password".
     ![WrapAround sign-in form with email address and password fields](img/accept-your-invite-signin-desktop.png)
 
 3. Enter the email address the invite was sent to, and the temporary password.
-4. When prompted, set a new permanent password: at least 8 characters, including a number, an uppercase letter, and a special character.
+4. When prompted, set a new permanent password. The screen tells you what it needs to include.
 5. Sign in again with your new password.
 
 ## What you'll see
