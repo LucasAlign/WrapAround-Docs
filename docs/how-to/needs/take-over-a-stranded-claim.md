@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-08
+last_reviewed: 2026-12-17
 ---
 
 <!-- @backend: code-checked against Align-Core (canTakeOverStrandedClaim, PUT /need-claims/{id}, #467/#468):
@@ -42,7 +42,7 @@ last_reviewed: 2026-11-08
 - On a recurring need, only that one date moves to you. Any other dates the paused volunteer holds stay theirs, so take over each date you want.
 
 !!! note "Why these dates need cover"
-    A claim held by a paused or disabled volunteer is still listed, but it no longer counts as coverage, so the need can read as **Open** again. That volunteer has lost access to the family and gets no reminders. Admins, coordinators and advocates see a red banner on the Schedule page ("N upcoming needs are claimed by a paused or disabled volunteer") and a **Needs claimed by paused volunteers** count under **What needs attention** on the advocate dashboard; the count only appears while there is something to fix.
+    A claim held by a paused or disabled volunteer is still listed, but it no longer counts as coverage, so the need can read as **Open** again. That volunteer has lost access to the family and gets no reminders. Anyone who manages the family's needs (admins, coordinators, advocates and lead volunteers) sees a red banner on the Schedule page ("N upcoming needs are claimed by a paused or disabled volunteer. They're shown in red. Reassign or remove them so the family is covered."), and advocates see a **Needs claimed by paused volunteers** count under **What needs attention** on the advocate dashboard; the count only appears while there is something to fix.
 
 ## Related
 

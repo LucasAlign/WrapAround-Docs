@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-17
 ---
 
 # Start a group training session
@@ -36,11 +36,18 @@ The session's waiting room opens. It shows a 6-character code and a QR code unde
 
 When everyone's in, click **Start session**. To call it off instead, click **Cancel session**.
 
+### Add someone who can't scan the code
+
+If a volunteer in the room can't join on their own device, add them yourself. Next to the **Joined** list (before or during the session), click **Add volunteer**, type a name or email in **Search volunteers…**, and select the person. You see "Added" with their name, and they appear under **Joined**. The list only offers volunteers you can see (your church's volunteers and those serving your families), and leaves out anyone already in the session. If the session has already ended, you see "This session has ended" instead.
+
+<!-- @backend: Align-Core#577 lets a host add "a volunteer or advocate"; the picker lists
+     GET /volunteers results, so confirm whether advocates appear in it for an advocate host. -->
+
 !!! tip "Still finishing your own training?"
     Hosting doesn't require your own required modules to be complete. While you still have modules left, your **Training** page also has a **Group training** panel with the same **Start group training** button. Once you've finished all your training, that page shows **Training Complete!** instead, so use **Volunteer Training**.
 
 !!! tip "Left the page?"
-    While your session is still running, the **Group training** panel on your **Training** page shows **Resume hosting**. The session is also listed on the **Group Training** tab with its join code.
+    While your session is still running, the **Group training** panel on your **Training** page shows **Resume hosting**. The session is also listed on the **Group Training** tab with its join code. Click its row and choose **Join as host** to go back to the host view, or **Complete session** to end it for everyone. A running session stays open, and can be rejoined, even after its scheduled end time.
 
 ## Related
 

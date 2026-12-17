@@ -42,6 +42,7 @@ here you can reach your family, needs, schedule, and messages.
 
 ## Related
 
+- [Set your password after signing in with Google](set-your-password-after-google-sign-in.md)
 - [Update your profile](update-profile.md)
 - [Upload your photo](upload-photo.md)
 - [Didn't get your invite, or can't sign in?](../../reference/troubleshooting.md)

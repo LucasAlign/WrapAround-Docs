@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-29
+last_reviewed: 2026-12-17
 ---
 
 <!-- @frontend verified 2026-08-27 end-to-end live on the dev instance, using a real
@@ -37,10 +37,9 @@ register yourself.
 
    ![The family registration form — Parent's full name, Family/household name, Email, Phone, County, Password, and the Terms of Service/Privacy Policy agreement.](img/fam-signup-form-desktop.png)
 
-2. **Confirm your email.** WrapAround emails you a 6-digit code. Enter it on the
-   **Confirm your email** screen and continue — this signs you in automatically.
+2. **Verify your email, then sign in.** WrapAround emails you a 6-digit code and opens the **Verify your email** page. Type the code into **Verification code** and click **Verify my email**. On **Email verified**, click **Sign in** and sign in with the email and password you just chose.
 
-   ![Confirm your email screen with a 6-digit Confirmation code field.](img/fam-signup-confirm-desktop.png)
+    If your phone reloads the page while you go get the code from your email, you land back on **Verify your email** with your address filled in, so just enter the code. Need a new code? Click **Resend verification email**. Typed the wrong address? Click **Use a different email**.
 
 3. **Sign the participation agreement.** Before you can reach your dashboard, you're
    asked to review and sign your program's active **participation agreement**. Read it,

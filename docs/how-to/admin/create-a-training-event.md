@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-17
+last_reviewed: 2026-12-17
 ---
 
 # Create a training event
@@ -49,8 +49,7 @@ intended product rule before this page reaches ready. -->
 
 The published event shows on the public **Upcoming training** page and in volunteers'
 **Scheduled training events** list on their **Training** page. Each row shows its date,
-location and how many **RSVPs** it has. Select **Details/Roster** to see who's coming,
-their **Partner church** and **Attendance**, cancel an RSVP for someone, or **Export CSV**.
+location and how many **RSVPs** it has. Select **Details/Roster** to see who's coming, with their **Contact**, **Partner church**, **County** and **Attendance**; cancel an RSVP for someone; or **Export CSV** (the export includes the county too). People the host added to the live session without an RSVP are listed separately under **Added by the host**.
 
 ## Repeat an event on a schedule
 
