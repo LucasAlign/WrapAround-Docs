@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-11
+last_reviewed: 2026-12-17
 ---
 
 <!-- @frontend verified 2026-11-11 against Align-FrontEnd main (701b73b): pages/needs.tsx,
@@ -49,6 +49,11 @@ and you're assigned to a family.
 
 A list of your family's needs, with the ones that still need help on the **Available**
 tab. When you find one you can do, [claim it](claim-a-need.md).
+
+A need drops off **Available** (and off the **Open Needs** panel on your **Home** page) the day after its date passes if nobody signed up for it. A recurring need stays up as long as it has dates left. You can't sign up for a date that's already gone by.
+
+!!! note "Expired needs (for advocates, lead volunteers and staff)"
+    If you manage your family's needs, you also see an **Expired** tab. It lists needs whose date passed without a volunteer, with the note "They aren't counted as fulfilled." To offer one again, edit it and change the date; otherwise, delete it.
 
 !!! note "Program staff see different labels"
     Admins and coordinators open a family's **Needs** tab from **Families**. The page is

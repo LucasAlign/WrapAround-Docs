@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-17
 ---
 
 # View attendees of a group training
@@ -30,6 +30,7 @@ last_reviewed: 2026-11-28
     ![The session panel on a phone.](../../assets/screens/view-training-attendees/session-attendees-mobile.png)
 
 5. If the session is still live and someone joined by mistake, click the remove icon next to their name (**Remove from session**).
+6. If you're hosting a live session, the panel also has **Join as host** (back to the host view) and **Complete session**. **Complete session** asks you to confirm, then ends the session for everyone and marks it completed. Attendees can no longer join.
 
 ## What you'll see
 

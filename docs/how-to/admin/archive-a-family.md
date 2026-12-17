@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-08
+last_reviewed: 2026-12-17
 ---
 
 # Archive a family or child

@@ -67,6 +67,7 @@ nav:
   - How-To Guides:
       - Account & Profile:
           - Accept your invite & sign in: how-to/account/accept-invite.md
+          - Set your password after signing in with Google: how-to/account/set-your-password-after-google-sign-in.md
           - Sign up as a volunteer: how-to/account/volunteer-self-signup.md
           - Verify your email from a link: how-to/account/verify-your-email-from-a-link.md
           - Update your profile: how-to/account/update-profile.md

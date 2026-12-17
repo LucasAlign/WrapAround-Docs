@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-12-08
+last_reviewed: 2026-12-17
 ---
 
 <!-- @backend verified: completing all assigned modules auto-promotes a trainee to
@@ -26,6 +26,12 @@ you serve.
    You'll see your **modules** and your progress on each.
 2. Open a module to work through it, then tap **Mark Complete** when you're done.
 3. Repeat until every assigned module shows as complete. Your progress updates as you go.
+
+## While your training is locked
+
+Until your required training is recorded, the rest of WrapAround is locked. The top of your **Training** page shows "All volunteer features are locked until your training is complete." You can still open **Training** and your own profile.
+
+If you try to open any other page, WrapAround brings you back to **Training** and shows a **Training required** message. Choose **Go to profile** to update your profile, or **Back to training** to keep going. Every volunteer feature unlocks once your required training is recorded.
 
 ## If your organization doesn't allow self-training
 
