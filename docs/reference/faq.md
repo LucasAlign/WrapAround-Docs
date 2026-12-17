@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: backend
+last_reviewed: 2026-12-08
 ---
 
 <!-- @frontend verified 2026-08-28 against already-verified pages elsewhere in this repo:
@@ -25,18 +26,18 @@ Volunteers can also skip the invite entirely and sign up themselves.
 → [Sign up as a volunteer](../how-to/account/volunteer-self-signup.md)
 
 **My temporary password doesn't work anymore.**
-Temporary passwords expire (typically after 7 days). Either use **Forgot your
-password?** on the sign-in screen, or ask the program to
+Temporary passwords expire after 45 days. Ask the program to
 [send you a new one](../how-to/admin/onboarding.md#resend-an-invite).
+**Forgot your password?** only works after you've signed in once and set your own password.
 
-**Why can I only see one family?**
-If you're a **volunteer**, you're meant to see just the family you're assigned to. That's
+**Why can't I see every family?**
+If you're a **volunteer**, you're meant to see just the families you're assigned to. That's
 how WrapAround keeps every family's information private.
 → [Roles & who sees what](../concepts/roles-and-visibility.md)
 
 **Can I support more than one family?**
-A volunteer is assigned to one family at a time. If you need a different or additional
-assignment, ask program staff.
+Yes. A volunteer can be assigned to more than one family. If you'd like an additional
+or different assignment, ask program staff.
 
 **I'm a foster/adoptive family — how do I get started?**
 Families can register themselves — no invite needed.

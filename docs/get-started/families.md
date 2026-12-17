@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-11-29
 ---
 
 <!-- @frontend verified 2026-08-27 end-to-end live on the dev instance, using a real
@@ -85,8 +86,7 @@ register yourself.
 
 !!! note "Care Requested / Needs Vetting"
     Right after signing the agreement, your family starts in a **vetting** status while
-    your program reviews your request. An advocate or coordinator moves you forward from
-    there.
+    your program reviews your request. Program staff move you forward from there.
 
 ## What you can do
 
@@ -95,6 +95,11 @@ WrapAround gives you a window into your own care circle:
 - See your family's circle — your advocate and the volunteers helping you.
 - See the **needs** raised for your family and who's helping with each.
 - See your family's **schedule**.
+- **Message** your care circle from **Messages**.
+
+Once your family is active, the menu shows **Home**, **My Family** (your family's details,
+which you can keep up to date), **Needs**, **Schedule**, **Messages** and
+**Notifications**.
 
 Creating needs, claiming tasks, and managing the schedule are handled by your advocate,
 program staff, and volunteers — so you can stay focused on your family.

@@ -68,11 +68,14 @@ nav:
       - Account & Profile:
           - Accept your invite & sign in: how-to/account/accept-invite.md
           - Sign up as a volunteer: how-to/account/volunteer-self-signup.md
+          - Verify your email from a link: how-to/account/verify-your-email-from-a-link.md
           - Update your profile: how-to/account/update-profile.md
+          - Reset your password from an email: how-to/account/reset-your-password-from-an-email.md
           - Upload your photo: how-to/account/upload-photo.md
           - Change your language: how-to/account/change-your-language.md
           - Manage your notification emails: how-to/account/manage-notification-emails.md
           - Sign the volunteer agreement: how-to/account/sign-the-volunteer-agreement.md
+          - Report a bug: how-to/account/report-a-bug.md
           - Change the app's language: how-to/account/change-your-language.md
           - Add WrapAround to your home screen: how-to/account/add-to-home-screen.md
           - Take the tour: how-to/account/take-the-tour.md
@@ -82,9 +85,12 @@ nav:
           - Accept your invite: how-to/advocate/accept-your-invite.md
           - Onboard a new volunteer: how-to/advocate/onboard-a-volunteer.md
           - View volunteer details: how-to/advocate/view-volunteer-details.md
+          - Add notes to a volunteer's profile: how-to/advocate/add-notes-to-a-volunteer.md
           - Modify a family's profile: how-to/advocate/modify-a-familys-profile.md
+          - Change a family's status: how-to/advocate/change-a-familys-status.md
           - Update your church's details: how-to/advocate/update-your-churchs-details.md
           - Manage a family's care team: how-to/advocate/manage-a-familys-care-team.md
+          - Print a family's care team roster: how-to/advocate/print-a-care-team-roster.md
           - Add parent or child information: how-to/advocate/add-parent-or-child-info.md
           - Invite a family's parents: how-to/advocate/invite-a-familys-parents.md
           - Assign a Lead Volunteer: how-to/advocate/assign-a-lead-volunteer.md
@@ -128,6 +134,7 @@ nav:
       - Training:
           - Find your modules & track progress: how-to/training/modules-and-progress.md
           - Access training resources: how-to/training/resources.md
+          - RSVP to a training event: how-to/training/rsvp-to-a-training-event.md
       - Admin & Staff:
           - Manage families & people: how-to/admin/families-and-people.md
           - Archive a family or child: how-to/admin/archive-a-family.md
@@ -135,7 +142,10 @@ nav:
           - Manage churches & counties: how-to/admin/organizations.md
           - Manage counties: how-to/admin/manage-counties.md
           - Onboard a family & invite people: how-to/admin/onboarding.md
+          - Send an invite link: how-to/admin/send-an-invite-link.md
           - Manage training modules: how-to/admin/training-management.md
+          - Create a training event: how-to/admin/create-a-training-event.md
+          - Change a user's role: how-to/admin/change-a-users-role.md
           - Manage family agreements: how-to/admin/family-agreements.md
           - Manage reference data: how-to/admin/reference-data.md
           - Oversight: how-to/admin/oversight.md
