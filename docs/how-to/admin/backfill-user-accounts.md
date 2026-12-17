@@ -1,6 +1,7 @@
 ---
 status: needs-review
 primary: frontend
+last_reviewed: 2026-12-09
 ---
 
 <!-- @frontend verified 2026-09-15 live on the dev instance, signed in as the demo

@@ -1,14 +1,14 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-09
 ---
 
-<!-- @backend: confirm the scope rule for Advocates adding/removing parents and adding/editing
-children (Align-Core #491: families their church serves; child DELETE stays admin-only;
-primary_contact is ignored on an Advocate's parent create). Frontend side verified against
-family-detail.tsx and families-modals.tsx (Align-FrontEnd #768). -->
-
+<!-- docs-agent 2026-12-09: scope rules confirmed in Align-Core handlers/people/index.ts —
+handleChildren lets advocates POST/PUT children in their serviceable families but blocks DELETE
+(admins + the family itself only); parent POST forces primary_contact=false for non-admins.
+Frontend: family-detail.tsx (canDeleteChildren = isAdmin, canSetPrimaryOnCreate = isAdmin, no
+restrictPrimaryContact on the edit form) and families-modals.tsx. -->
 # Add parent or child information
 
 **Who this is for:** Advocates (Admins and Coordinators do the same thing).
@@ -41,7 +41,8 @@ The new person appears in the Household list straight away.
 ## What you can't do
 
 - **Set the primary contact when adding a parent.** The **Primary contact** checkbox isn't
-  shown to Advocates; ask an Admin or Coordinator.
+  on the add form for Advocates. Add the parent first, then click their pencil (**Edit**
+  *name*), check **Primary contact**, and click **Save**.
 - **Remove a child.** Advocates can edit and archive a child (the archive icon), but the
   remove (trash) icon is Admin/Coordinator-only.
 - **Remove the primary contact** until another parent is made the primary contact; the
