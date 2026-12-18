@@ -1,13 +1,8 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-04
+last_reviewed: 2026-12-18
 ---
-
-<!-- @backend: confirm that Coordinators (not only Central Admins) may create, rename and delete
-     counties. The frontend shows the Counties page to both admin roles (route-access.ts) and the
-     organizations handler allows POST/PUT/DELETE for callers where isAdmin is true; confirm that
-     flag covers the Coordinators group. -->
 
 # Manage counties
 
