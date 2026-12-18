@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-12
+last_reviewed: 2026-12-18
 ---
 
 # Create a recurring need
@@ -25,7 +25,9 @@ last_reviewed: 2026-11-12
 4. Choose a **Frequency**: **Daily**, **Weekly, on set days**, **Monthly, on a date**,
    **Monthly, on a weekday**, or **Yearly**.
 5. Set **Repeat every** (for example, every 1 week), then pick the days. For
-   **Weekly, on set days**, tap the days under **On these days** (Su–Sa).
+   **Weekly, on set days**, tap the days under **On these days** (Su–Sa). For
+   **Monthly, on a date**, choose the **Day of month**. For **Monthly, on a weekday**, choose
+   the weekday under **On these weekdays** (select **Add another weekday** to add more).
 6. Set **Ends**: **Never**, **After a number of times**, or **On a date**.
 7. Select **Post Need**.
 

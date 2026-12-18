@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-11
+last_reviewed: 2026-12-18
 ---
 
 <!-- @frontend verified live end-to-end 2026-08-27, using two real throwaway accounts
@@ -46,7 +46,7 @@ with WrapAround, using an email your church leaders can recognize helps them pla
 
 5. You may see **Setting up your account** for a few seconds while WrapAround finishes your registration.
 6. If your program uses a volunteer agreement, the **Volunteer agreement** page opens next. Read it, choose **Review & sign**, check your details on **Confirm your signature**, and choose **I agree & sign**.
-7. You land on **Complete your profile**. Under **Your mailing address**, fill in your **street address**, **city**, **state**, and **ZIP code**. Then, under **Your church**, select your **attending church** from the list.
+7. You land on **Complete your profile**. Under **Your mailing address**, fill in your **Street address**, **City**, **State**, and **ZIP code**. Then, under **Your church**, select your **Attending church** from the list.
 
     ![Complete your profile screen with a church dropdown and address fields](img/volunteer-signup-profile-desktop.png)
 

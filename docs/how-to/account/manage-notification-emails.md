@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-17
+last_reviewed: 2026-12-18
 ---
 
 # Manage your notification emails
@@ -86,6 +86,7 @@ them (see the next section).
 | **Family posts** | A lead volunteer, advocate, or admin posts an update for a family you serve. |
 | **Training event reminders** | A reminder before a training event you registered for. |
 | **Church changes digest** | A Monday/Wednesday/Friday summary of churches added, changed, or removed. |
+| **Unread messages** | A summary when you have messages you haven't read for 30 minutes or more. |
 
 !!! info "New needs that already have a volunteer"
     When someone posts a need and assigns a volunteer to it right away, the **New needs**
@@ -96,6 +97,11 @@ them (see the next section).
     emails, and any change or cancellation notices always send. Only the reminder before the
     event follows the **Training event reminders** toggle. The reminder email's
     **Turn off event reminders** link brings you straight to this card.
+
+!!! info "Unread messages lists counts, never message text"
+    The **Unread messages** email tells you how many messages are waiting and in which
+    conversations. It never includes what the messages say, and it never tells you about the
+    same message twice. Opening a conversation marks its messages as read.
 
 !!! info "Stalled family onboarding is off until you turn it on"
     Every toggle starts **on**, except **Stalled family onboarding**. It starts **off**, and
@@ -119,7 +125,7 @@ The card starts with the notifications meant for your role:
 Every role also sees the newer toggles: **Need changes**, **Coverage requests**,
 **Unfilled needs coming due**, **Upcoming event reminders**, **Family assignments**,
 **Childcare clearance expiring**, **Stalled family onboarding**, **Care community
-expiring**, **Family posts**, and **Church changes digest**. Some of these rarely or never apply to your role. Leaving one on when it doesn't
+expiring**, **Family posts**, **Church changes digest**, and **Unread messages**. Some of these rarely or never apply to your role. Leaving one on when it doesn't
 apply to you does nothing.
 
 ![The Notifications card for a coordinator, showing the staff toggles followed by the newer toggles every role sees.](../../assets/screens/manage-notification-emails/notifications-card-staff.png)

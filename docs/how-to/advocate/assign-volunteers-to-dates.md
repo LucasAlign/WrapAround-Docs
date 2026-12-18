@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-10
+last_reviewed: 2026-12-18
 ---
 
 # Assign volunteers to several dates of a recurring need
@@ -9,8 +9,6 @@ last_reviewed: 2026-11-10
 **Who this is for:** Advocates and lead volunteers
 **When to use it:** When you want to put one or more care-team volunteers on many dates of a recurring need in one pass, instead of covering one day at a time.
 **Before you start:** The family needs a recurring need with open dates in the next 120 days, and the volunteers must already be on the family's care team. Pick the family in **Select Family** on the **Needs** page.
-
-<!-- @backend: the frontend shows the button to advocates and lead volunteers only and tries POST /wraparound/need-claims/batch, falling back to one claim per date. Align-Core main has no batch handler, so confirm who may create claims for other volunteers and that the fallback follows the same rules. -->
 
 ## Steps
 
@@ -32,7 +30,7 @@ last_reviewed: 2026-11-10
 
 ## What you'll see
 
-Each volunteer and date pair gets one result: **Assigned**, **Already assigned**, **Skipped: already covered** or **Failed**. Existing assignments are never overwritten. Use **Back** at any step to change your choices before you assign.
+Each volunteer and date pair gets one result: **Assigned**, **Already assigned**, **Skipped: already covered** or **Failed**. Existing assignments are never overwritten. A volunteer who isn't cleared for childcare can't be assigned to a need that requires childcare approval, so those dates show **Failed**. Use **Back** at any step to change your choices before you assign.
 
 ## Related
 

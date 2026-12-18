@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-10
+last_reviewed: 2026-12-18
 ---
 
 # See what each volunteer has committed to
@@ -31,7 +31,7 @@ last_reviewed: 2026-11-10
 
 A two-column list with **Volunteer** and **Needs being met**. Each need shows its title, date and time, and, for a recurring need, a plain-language description of the repeat. The line under the filters shows the date range and "Recurring dates included". A volunteer with nothing coming up shows "No upcoming commitments". If the family has no volunteers yet, the list says "No volunteers on this care team yet."
 
-Dates a volunteer was excused from, and dates a cover volunteer took over, are already accounted for. Cancelled and closed needs are left out. A volunteer who has left the care team but still holds a commitment stays in the list. Volunteers whose status is paused or disabled are not listed unless they still hold a commitment.
+Dates a volunteer was excused from, and dates a cover volunteer took over, are already accounted for. Cancelled, closed and expired needs are left out. A volunteer who has left the care team but still holds a commitment stays in the list. Volunteers whose status is paused or disabled are not listed unless they still hold a commitment.
 
 !!! note
     The details window opened from this view is read-only. Use **Posted needs** to edit or reassign a need.
