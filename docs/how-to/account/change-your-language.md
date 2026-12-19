@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-12
+last_reviewed: 2026-12-19
 ---
 
 # Change your language
@@ -13,8 +13,11 @@ sign in.
 
 ## Steps
 
-1. Open **Profile Settings**: select your name and picture at the bottom of the sidebar on a
-   computer, or tap your profile picture in the top-right corner on a phone.
+1. Open **Profile Settings**:
+    - **Admins and Coordinators:** select **Settings** in the top nav, or your profile
+      picture in the top-right corner.
+    - **Everyone else:** select your name and picture at the bottom of the sidebar on a
+      computer, or tap your profile picture in the top-right corner on a phone.
 2. At the top of the page, find **Choose your language / English · Español**.
 3. Open the menu and choose **English** or **Español**.
 
@@ -38,7 +41,8 @@ A short line under the menu says where your choice is kept:
   this device and browser only. Pick it again if you sign in somewhere else.
 - **Your language preference follows your account.** Your choice is saved to your account
   and follows you to other devices. When you change it, you'll see **Language saved to your
-  account.**
+  account.** If you see **Could not save your account language. Try again.**, the change
+  didn't save. Pick the language again.
 
 !!! note "Some content stays as it was written"
     The language setting translates WrapAround's own menus and labels. Things people type,

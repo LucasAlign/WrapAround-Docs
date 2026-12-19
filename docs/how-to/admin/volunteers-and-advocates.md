@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-17
+last_reviewed: 2026-12-19
 ---
 
 <!-- @backend verified 2026-11-17 (Align-Core #180, volunteer_families): a volunteer can be
@@ -38,19 +38,20 @@ exists.
 A volunteer can see **only the families they're assigned to**, so the assignment is what
 gives them access. A volunteer can serve more than one family.
 
-1. Open the volunteer's record.
-2. Set the **Family** field. Changing it moves the volunteer from their current family to
+1. Open the volunteer's record, go to the **Details** tab, and select **Edit**.
+2. Under **Assignment**, set the **Family** field. Changing it moves the volunteer from their current family to
    the new one; clearing it unassigns them. To add a volunteer to another family without
    removing the first, use that family's care team instead — see
    [Manage a family's care team](../advocate/manage-a-familys-care-team.md).
-3. Save. They can now see that family's needs, schedule, and messages, and nothing from
+3. Select **Save**. They can now see that family's needs, schedule, and messages, and nothing from
    families they don't serve.
 
 ## Set roles & statuses
 
-1. Open the person's profile.
+1. Open the person's record, go to the **Details** tab, and select **Edit**.
 2. Set their **Volunteer Status** (where they are in their journey; your organization
-   names these) and any details like support type or **Childcare Status**.
+   names these) and any details like **Support Types** or **Childcare Status**, then
+   select **Save**.
    → [Statuses explained](../../reference/statuses.md)
 3. To give a volunteer extra abilities within a family, make them that family's **Lead
    Volunteer**. A lead can do more (such as create or remove needs) but only for the
@@ -60,15 +61,16 @@ gives them access. A volunteer can serve more than one family.
 
 ## Activate a trained volunteer
 
-When someone finishes their training they become **trained but not yet active**. To let
-them start serving:
+When someone finishes every training module required for their role, WrapAround marks
+them trained automatically. There's no separate activation list: you let them start
+serving by changing their status.
 
-1. On the **Volunteers/Advocates** page, expand the **In Training** section to find trainees.
-   <!-- @frontend: no "In Training" / "Awaiting Activation" section found in
-   pages/volunteers.tsx as of 2026-11-17 (only training.tsx still references
-   trained_not_active). Confirm how a trained volunteer is activated today. -->
-2. Open someone who has finished training and **activate** them.
-3. Assign them to a family if you haven't already.
+1. On **Volunteers/Advocates**, open the person's record. The **Training & Certs** tab
+   shows their progress. If they finished their training outside WrapAround, select
+   **Mark All Trained** there.
+2. Go to the **Details** tab, select **Edit**, and set **Volunteer Status** to the status
+   your organization uses for active volunteers.
+3. Assign them to a family if you haven't already, then select **Save**.
 
 ## Related
 
