@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-17
+last_reviewed: 2026-12-19
 ---
 
 # Change a user's role
@@ -46,8 +46,14 @@ role. You also can't change your own role, and only an Admin can make someone an
 change an Admin's role. The **Change role** icon only appears on rows you're allowed to
 change.
 
-<!-- @backend: confirm the full rule set (tiers, self-change, Admin-only for central_admin,
-any last-admin guard) against utils/user-role-change.ts before this page reaches ready. -->
+A few changes are refused when you confirm, and the dialog shows why:
+
+- **The last Admin.** You can't move the only remaining Admin to Coordinator. Make someone
+  else an Admin first.
+- **Deactivated accounts.** Reactivate the person before you change their role.
+- **Archived families.** You can't make someone the Lead volunteer of an archived family.
+- **Churches not taking assignments.** An Advocate's church must be accepting new
+  assignments.
 
 ## Related
 

@@ -1,7 +1,7 @@
 ---
 status: draft
 primary: frontend
-last_reviewed: 2026-11-17
+last_reviewed: 2026-12-19
 ---
 
 # RSVP to a training event
@@ -35,11 +35,14 @@ doesn't have an account yet.
 
 **You're going!** and a confirmation email with the details. Use **Add to calendar** to
 save the date. For an in-person event the address arrives by email 48 hours before; for
-an online event the meeting link arrives 15 minutes before. Neither is shown on the
-public page.
+an online event the meeting link arrives by email 15 minutes before. The public events
+page never shows either one.
 
 Once you're signed in, your RSVPs also appear under **Your upcoming training events** on
-your dashboard.
+your dashboard. Each one shows the event's full address (in person) or **Online**, with
+**Add to calendar** and **Cancel RSVP**. For an online event you've RSVP'd to, a **Join
+meeting** button appears there and on the event page. When the host starts the session,
+a **Join session** button appears too.
 
 !!! note "Can't RSVP?"
     A date can't take RSVPs once it's **Full**, its **RSVP deadline** has passed, or it's
@@ -50,8 +53,9 @@ your dashboard.
 ## Cancel your RSVP
 
 Open the event (or find it under **Your upcoming training events**), select **Cancel
-RSVP**, then confirm. Your spot opens up for someone else. You can cancel any time until
-the event starts.
+RSVP**, then select **Cancel RSVP** again in **Cancel your RSVP?** (or **Keep my spot** to
+stay registered). Your spot opens up for someone else. You can cancel any time until the
+event starts.
 
 ## Related
 

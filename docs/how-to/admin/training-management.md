@@ -1,54 +1,61 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-17
+last_reviewed: 2026-12-19
 ---
 
 # Manage training modules
 
-**Who this is for:** Central Admin, Coordinator (coordinators see their own county's
-volunteers; central admins see everyone).
+**Who this is for:** Admins and Coordinators.
 **When to use it:** To create or change training content, control which modules are
 required, and check on training progress and group sessions across the whole
-organization (or your county).
+organization.
 **Before you start:** Nothing.
 
 ## Steps
 
 1. Open **Training Management** from the top nav.
 
-    ![Training Management page — Volunteers tab, showing module/volunteer/completion stats and a per-volunteer progress list.](img/training-management-desktop.png)
+    ![The Volunteers tab of Training Management: summary tiles above the Volunteer Progress table, with the Show completed button outlined.](../../assets/screens/training-management/volunteers-tab.png)
 
 2. The page has these tabs:
-    - **Volunteers** — a progress matrix: every volunteer, their completion percentage,
-      how many required modules they've finished (e.g. "1 / 6"), whether they're in a
-      group training session, and their status (**In Progress** / **Not Started** /
-      completed). Search by name, or toggle **Show completed** to include volunteers
-      who've finished everything. **Invite Trainee** starts onboarding for a new
-      volunteer from here.
-    - **Training Modules** — create, edit, delete, and reorder the modules themselves. Use
-      **New Module** to add one (Module title, description, duration, and an external URL),
-      and check **Required for all volunteers** to make it count toward completion — leave
-      it unchecked for an optional module.
-      <!-- @frontend verified 2026-08-27 against training-management-modals.tsx
-      (ModulesManager): New Module / Edit Module form fields and the "Required for all
-      volunteers" checkbox confirmed; reorder confirmed (orderIndex-based). -->
-    - **Group Training** — see and manage group training sessions across every family/
-      church in your scope, not just the ones you personally lead.
-    - **Events** — Central Admins only. Public training events that volunteers can RSVP
-      to: create single dates or a series, publish them, and see each event's roster. See
+    - **Volunteers**: summary tiles (**Modules**, **Fully Trained**, **Volunteers**,
+      **Avg. Completion**), then the **Volunteer Progress** table. Each row shows the
+      person's **Progress** bar, how many required modules they've finished under
+      **Required** (for example "1 / 6"), any **Group Training** sessions they joined, and a
+      **Next action** badge: **Needs to start**, **In progress** or **Trained**. Select a
+      row to see that person's progress module by module.
+      Narrow the table with **Search volunteer…**, the role filter (**All roles**,
+      **Volunteers**, **Advocates**) and the status filter (**All statuses**, **Needs to
+      start**, **In progress**, **Completed**). Fully trained people are hidden at first:
+      select **Show completed** to include them, or **Hide completed** to hide them again.
+      **Invite Trainee** starts onboarding for a new volunteer from here. Below the table,
+      **Resources & Links** holds external training materials for volunteers; select **Add
+      Resource** to add one.
+    - **Training Modules**: create, edit, delete, and reorder the modules themselves.
+      Trainees work through them in the order shown; use the arrows to change it. Select
+      **Add Module** to add one (**Title**, **Description**, **Category**, **Duration
+      (minutes)** and **External URL**). Under **Required for**, check **Volunteers**,
+      **Advocates**, or both to make the module count toward that role's completion. Leave
+      both unchecked to make it optional for everyone.
+
+        ![The New Module form on the Training Modules tab, with the Required for checkboxes (Volunteers, Advocates) outlined.](../../assets/screens/training-management/add-module-required-for.png)
+
+    - **Group Training**: see and manage group training sessions across every family and
+      church, not just the ones you personally lead.
+    - **Events**: Admins only. Public training events that volunteers can RSVP to: create
+      single dates or a series, publish them, and see each event's roster. See
       [Create a training event](create-a-training-event.md). Coordinators don't see this
       tab.
-3. To change what's required, mandatory, or in what order, use the **Training Modules**
-   tab. To check on an individual volunteer's progress, use **Volunteers** and search
-   for their name.
+3. To change what's required, or in what order, use the **Training Modules** tab. To
+   check on one person's progress, use **Volunteers** and search for their name.
 
 ## What you'll see
 
-- The four summary tiles at the top (**Modules**, **Fully Trained**, **Volunteers**,
-  **Avg. Completion**) update immediately as data changes.
-- A coordinator's view is automatically scoped to their county — the same page,
-  narrower dataset.
+- The summary tiles at the top of **Volunteers** update as people complete modules.
+  Select the **Modules** tile to jump to **Training Modules**.
+- Admins and Coordinators see the same organization-wide list. Coordinators aren't
+  limited to their own counties here.
 
 !!! tip "This is different from a volunteer's own Training page"
     Volunteers and lead volunteers see a personal progress view under **Training** in

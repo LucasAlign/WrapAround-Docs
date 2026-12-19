@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-19
 ---
 
 <!-- @frontend verified 2026-11-24 against Align-FrontEnd #842 (pages/profile.tsx): Change
@@ -17,9 +17,11 @@ shows a "Check your email" toast and an instructions card, and the button become
 
 ## Open Profile Settings
 
-- **On a computer:** select **your name and profile picture** at the bottom of the left
-  sidebar.
-- **On a phone:** tap your **profile picture** in the top-right corner.
+- **Admins and Coordinators:** select **Settings** in the top nav, or your profile picture
+  in the top-right corner.
+- **Everyone else, on a computer:** select **your name and profile picture** at the bottom
+  of the left sidebar.
+- **Everyone else, on a phone:** tap your **profile picture** in the top-right corner.
 
 ## Change your name or phone number
 
@@ -31,8 +33,9 @@ shows a "Check your email" toast and an instructions card, and the button become
 
 2. If you see an **Address** card, you can also edit **Street**, **City**, **State**, and
    **ZIP** there.
-3. Select **Save Changes** below the address. The button stays greyed out until you've
-   changed something.
+3. Select **Save Changes** below the **Address** card (or below **Personal Information** if
+   you don't have an Address card). The button stays greyed out until you've changed
+   something.
 
     ![The Address card with the Save Changes button outlined below it.](../../assets/screens/update-profile/address-save.png)
 

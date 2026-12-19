@@ -149,6 +149,7 @@ nav:
           - Manage family agreements: how-to/admin/family-agreements.md
           - Manage reference data: how-to/admin/reference-data.md
           - Oversight: how-to/admin/oversight.md
+          - Undo a change from the audit log: how-to/admin/undo-a-change-from-the-audit-log.md
           - Build a Reports & Impact report: how-to/admin/reports-and-impact.md
           - Backfill user accounts: how-to/admin/backfill-user-accounts.md
       - Report Metrics:

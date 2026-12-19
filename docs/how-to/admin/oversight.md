@@ -66,8 +66,12 @@ who did what.
 
 ![The audit log, under Admin Management.](img/oversight-audit-log-desktop.png)
 
+Many changes can be put back from here. See
+[Undo a change from the audit log](undo-a-change-from-the-audit-log.md).
+
 ## Related
 
+- [Undo a change from the audit log](undo-a-change-from-the-audit-log.md)
 - [Manage volunteers & advocates](volunteers-and-advocates.md)
 - [Manage families & people](families-and-people.md)
 - [Roles & permissions matrix](../../reference/permissions-matrix.md)
