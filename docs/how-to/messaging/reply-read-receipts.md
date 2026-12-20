@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-19
 ---
 
 <!-- @frontend verified 2026-11-24 against Align-FrontEnd #837 (pages/messages.tsx,
@@ -21,7 +21,7 @@ marks it read (Align-Core #551). There is still no read-receipt (seen-by) indica
 
 # Reply to a thread
 
-**Who this is for:** Volunteers, advocates, and program staff.
+**Who this is for:** Volunteers, advocates, families, and program staff.
 **When to use it:** When you're keeping a conversation going.
 **Before you start:** You're in a [thread](start-thread.md), or someone has messaged you.
 
@@ -36,6 +36,11 @@ marks it read (Align-Core #551). There is still no read-receipt (seen-by) indica
    send arrow). Your reply joins the conversation, newest at the bottom.
 
     ![Open thread with a typed reply sent](img/thread-open-desktop.png)
+
+!!! tip "Unsent replies are kept"
+    If you type a reply and switch to another conversation before sending, WrapAround keeps
+    what you typed for that conversation on this device and browser, so it's there when you
+    come back.
 
 ## What you'll see
 
@@ -56,4 +61,5 @@ Opening a conversation marks its messages as read, so its badge clears.
 ## Related
 
 - [Start a thread](start-thread.md)
+- [Leave a conversation](leave-a-conversation.md)
 - [Notifications](notifications.md)

@@ -128,6 +128,7 @@ nav:
       - Messaging:
           - Start a thread: how-to/messaging/start-thread.md
           - Replies & read receipts: how-to/messaging/reply-read-receipts.md
+          - Leave a conversation: how-to/messaging/leave-a-conversation.md
           - Notifications: how-to/messaging/notifications.md
       - Posts:
           - Read & comment on posts: how-to/posts/read-and-comment.md

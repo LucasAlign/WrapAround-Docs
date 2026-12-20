@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-19
 ---
 
 <!-- @frontend verified 2026-11-24 against Align-FrontEnd pages/admin-management.tsx: the
@@ -52,7 +52,8 @@ agreement text families sign when they register.
 5. To make an older version the one families sign, select its **Make active** icon in
    **Version History**. A version that already has signatures is **locked**: you can view
    it but can't edit or delete it (that would change what families already agreed to).
-   Create a new version instead.
+   Create a new version instead. You also can't delete the active version: make another
+   version active first.
 6. To read a version's full text, select its **View** (eye) icon.
 
 ## What you'll see

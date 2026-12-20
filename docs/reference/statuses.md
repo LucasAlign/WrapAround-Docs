@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: backend
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-19
 ---
 
 <!-- @backend verified 2026-10-22 against Align-Core: family and volunteer gates key off the admin-assigned
@@ -13,7 +13,7 @@ not on leaving vetting (requiresSignedAgreement in handlers/people/index.ts). --
 # Statuses explained
 
 Many records in WrapAround carry a **status** that tracks where they are in their lifecycle.
-Statuses are managed lists — program staff can adjust the available options — so the live
+Statuses are managed lists — Central Admins can adjust the available options — so the live
 list you see in the app is always the source of truth. Below are the standard values and
 the few that drive how the system behaves.
 
@@ -72,7 +72,8 @@ asserted here — confirm before marking ready. -->
 
 ## Where statuses come from
 
-Statuses are reference lists kept centrally and editable by staff, so treat the app's
+Statuses are reference lists kept centrally and editable by Central Admins (under
+**Admin Management** → **Add/Remove Reference Data**), so treat the app's
 current list as authoritative. The system acts on a status's category rather than its name: the participation-agreement
 check runs when a family moves from a *vetting* or *inactive* status into care, and the
 volunteer status in the *intake* category is the starting point for a new volunteer.
