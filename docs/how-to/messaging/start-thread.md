@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: frontend
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-19
 ---
 
 <!-- @frontend verified 2026-11-24 against Align-FrontEnd #834 (pages/messages.tsx): only
@@ -65,4 +65,5 @@ Your new thread appears in the messages list, and everyone you included can read
 ## Related
 
 - [Replies & read receipts](reply-read-receipts.md)
+- [Leave a conversation](leave-a-conversation.md)
 - [Notifications](notifications.md)

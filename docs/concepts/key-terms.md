@@ -1,7 +1,7 @@
 ---
 status: needs-review
 primary: backend
-last_reviewed: 2026-11-17
+last_reviewed: 2026-12-19
 ---
 
 <!-- @frontend verified 2026-08-28: cross-checked against the fuller
@@ -29,11 +29,12 @@ in-app wording, is in the [Glossary](../reference/glossary.md).
 - **Training event** — a scheduled training date, in person or online, that volunteers
   **RSVP** to from a public events page.
 - **Status** — a lifecycle stage (for example a family's or volunteer's), managed as an
-  editable list by program staff. → [Statuses explained](../reference/statuses.md)
+  editable list by Central Admins. → [Statuses explained](../reference/statuses.md)
 - **Temporary password** — the one-time password from an invite email; you replace it
   with your own on first sign-in.
-- **Participation agreement** — the document a family signs before staff can move them out
-  of intake.
+- **Participation agreement** — the document a family signs before staff can move them into
+  care (an active or building status). Closing a family that drops out of intake doesn't
+  need a signature.
 - **Volunteer agreement** — the document a volunteer signs to finish onboarding.
 - **Central Admin**, **Coordinator**, **Advocate**, **Volunteer**, **Family** — the five
   roles. See [Roles & who sees what](roles-and-visibility.md).
